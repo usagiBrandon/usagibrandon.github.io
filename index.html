@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Brandon: coding projects and graphic design</title>
+  <meta name="description" content="Brandon is a first-year science student at UBC in Vancouver who builds study tools and designs graphics." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <script>
+    // Lay the page out for the 3D version before anything shows, so it never reshuffles while loading and a reload
+    // lands where you left off. If the code can't load, go back to the plain page.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const { classList } = document.documentElement
+      classList.add('gl', 'stops')
+      if (!location.hash.replace('#home', '')) classList.add('intro')
+      addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') classList.remove('gl', 'stops', 'intro') }, true)
+      // Slow connection: show the name anyway. Only counts while someone is looking, not in a background tab.
+      const waiting = () => setTimeout(() => { if (!document.hidden && !classList.contains('ready')) classList.remove('intro') }, 3000)
+      waiting()
+      document.addEventListener('visibilitychange', waiting)
+    }
+  </script>
+  <script type="module" crossorigin src="./assets/main-u9osHuMi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-CiaMVU1l.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="head sheet">
+    <a class="head-name" href="#home">Brandon</a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#design">Design</a>
+      <a href="./resume.html">Résumé</a>
+    </nav>
+  </header>
+
+  <!-- Names the next section and goes there. main.js keeps it up to date. -->
+  <button class="next" id="next" type="button">
+    <svg viewBox="0 0 12 16" aria-hidden="true"><path d="M6 1v14M1 10l5 5 5-5" /></svg>
+    <span class="label"></span>
+  </button>
+
+  <main>
+    <section id="home" class="home">
+      <h1>Hey, I’m <br>Brandon</h1>
+      <div class="about">
+        <p>I’m a first-year science student at UBC in Vancouver. I build study tools and design graphics. Scroll to see my work.</p>
+        <p>I’m interested in:</p>
+        <ul class="interests">
+          <li>Graphic design</li>
+          <li>UI/UX design</li>
+          <li>First aid</li>
+          <li>Machine learning/AI</li>
+          <li>Optometry</li>
+          <li>Healthcare</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="projects" aria-label="Coding projects">
+      <article class="project">
+        <div class="words">
+          <h2>EMR Trainer</h2>
+          <p>A practice patient for emergency medical responder students in BC. You type what you would do, and the patient responds.</p>
+          <p class="meta">TypeScript, Next.js. In progress.</p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="words">
+          <h2>Lecture Grabber</h2>
+          <p>Two bookmark buttons that save every lecture transcript and slide deck from a course as one zip.</p>
+          <p class="meta">JavaScript. <a href="https://usagibrandon.github.io/lecture-grabber/">Open site</a> <a href="https://github.com/usagiBrandon/lecture-grabber">View code</a></p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="words">
+          <h2>Cube Trainer</h2>
+          <p>A timer that connects to a Bluetooth Rubik’s cube, and lessons that teach students the beginner’s method.</p>
+          <p class="meta">Planned.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="design" class="design" aria-labelledby="design-title">
+      <div class="design-intro">
+        <h2 id="design-title">Design</h2>
+        <p>Posters, graphics and layouts.</p>
+      </div>
+      <ul class="works" id="works"></ul>
+    </section>
+
+    <section id="end" class="end" aria-label="Links">
+      <a href="./resume.html">Résumé</a>
+      <a href="https://github.com/usagiBrandon">GitHub</a>
+    </section>
+  </main>
+</body>
+</html>
