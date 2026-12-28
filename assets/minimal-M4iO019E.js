@@ -112,6 +112,7 @@ import{t as e}from"./works-B20XUwjI.js";var[t,n,r]=[`<!doctype html>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/src/style.css" />
   <link rel="stylesheet" href="/src/pages.css" />
+  <script>if (!location.hash) document.documentElement.classList.add('intro') // the opening, unless the link goes straight to a project<\/script>
   <script type="module" src="/src/pages.js"><\/script>
 </head>
 <body>
@@ -129,6 +130,8 @@ import{t as e}from"./works-B20XUwjI.js";var[t,n,r]=[`<!doctype html>
   </header>
 
   <main id="main" class="plain">
+    <div class="cols sheet" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="bars down" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div id="all">
       <header class="title"><h1 tabindex="-1">Projects</h1><p>Things I’ve built</p></header>
       <ul class="cards">
