@@ -1,4 +1,4 @@
-import{t as e}from"./works-B20XUwjI.js";var[t,n,r]=[`<!doctype html>
+import{t as e}from"./works-uGsuXL1K.js";var[t,n,r]=[`<!doctype html>
 <html lang="en-CA">
 <head>
   <meta charset="utf-8" />
@@ -130,7 +130,6 @@ import{t as e}from"./works-B20XUwjI.js";var[t,n,r]=[`<!doctype html>
   </header>
 
   <main id="main" class="plain">
-    <div class="cols sheet" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="bars down" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div id="all">
       <header class="title"><h1 tabindex="-1">Projects</h1><p>Things I’ve built</p></header>
