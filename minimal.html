@@ -5,32 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Brandon Wu: minimal version</title>
   <meta name="description" content="Brandon Wu’s projects, design work and résumé on one plain page." />
-  <meta name="theme-color" content="#ededed" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-  <script type="module" crossorigin src="./assets/minimal-M4iO019E.js"></script>
+  <script type="module" crossorigin src="./assets/minimal-4Hjmipds.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/works-B20XUwjI.js">
-  <link rel="stylesheet" crossorigin href="./assets/minimal-DkPufMak.css">
+  <link rel="stylesheet" crossorigin href="./assets/minimal-CMbqOe7S.css">
 </head>
 <body>
   <a class="skip" href="#projects">Skip to projects</a>
 
   <header>
     <h1><a href="#top">Brandon Wu</a></h1>
-    <nav aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#design">Design</a>
-      <a href="#resume">Résumé</a>
-    </nav>
-    <ul id="contact"></ul>
     <a class="full" href="./index.html">Full site</a>
   </header>
 
   <!-- minimal.js fills these from the full pages, so the words only live in one place. -->
   <main id="top">
     <div id="about"></div>
-    <section id="projects" aria-labelledby="t1"><h2 id="t1">Projects</h2><div></div></section>
-    <section id="design" aria-labelledby="t2"><h2 id="t2">Design</h2><div></div></section>
-    <section id="resume" aria-labelledby="t3"><h2 id="t3">Résumé</h2><div></div></section>
+    <div class="drops">
+      <details id="projects"><summary><h2>Projects</h2><span class="peek"></span></summary><div class="inside"></div></details>
+      <details id="resume"><summary><h2>Résumé</h2><span class="peek"></span></summary><div class="inside"></div></details>
+    </div>
+    <section id="design" aria-label="Design work">
+      <ul></ul>
+      <div class="controls">
+        <p aria-live="polite"></p>
+        <button type="button" aria-label="Previous piece">←</button>
+        <button type="button" aria-label="Next piece">→</button>
+      </div>
+    </section>
+    <ul id="contact"></ul>
     <noscript><p>This page needs JavaScript. The same information is on <a href="./projects.html">Projects</a>, <a href="./design.html">Design</a> and <a href="./resume.html">Résumé</a>.</p></noscript>
   </main>
 </body>
